@@ -9,3 +9,12 @@ Features:
 // Gamification elements for engagement
 // User progress analytics and visualization
 // Routine streak monitoring and notifications
+
+
+<img width="499" height="1080" alt="pathly1" src="https://github.com/user-attachments/assets/5c38b4b5-e3f5-4b88-8048-1366b9a3931b" />
+<img width="485" height="1048" alt="pathly2" src="https://github.com/user-attachments/assets/54861c8a-3a90-442e-abcb-f4244f2380d7" />
+<img width="429" height="929" alt="pathly3" src="https://github.com/user-attachments/assets/c8c9f11b-e86f-43fb-aeef-e9163a1b11b0" />
+<img width="432" height="921" alt="pathly4" src="https://github.com/user-attachments/assets/c9049387-fa38-45da-9362-6ad9b1aab8d6" />
+<img width="424" height="920" alt="pathly5" src="https://github.com/user-attachments/assets/b044909a-c18c-4122-9712-c669a536405a" />
+
+You can see the whole app on my profolio:
